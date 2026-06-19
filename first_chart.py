@@ -1,0 +1,11 @@
+import plotly.express as px
+
+fig = px.scatter(
+    px.data.iris(),
+    x="sepal_width",
+    y="sepal_length",
+    color="species"
+)
+
+fig.write_html("iris_scatter.html")
+fig.show()
